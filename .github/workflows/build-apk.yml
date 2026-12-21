@@ -119,3 +119,4 @@ jobs:
         with:
           name: TapFlow-Auto-Debug-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+          
