@@ -1,4 +1,4 @@
-name: Build TapFlow Auto APK
+name: Build TapFlow APK
 
 on:
   push:
@@ -13,7 +13,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v5
 
-      - name: Unzip TapFlow Auto v6
+      - name: Unzip Project
         run: |
           ZIP_FILE=$(find . -maxdepth 2 -name "*.zip" | head -n 1)
           if [ -z "$ZIP_FILE" ]; then echo "NO ZIP FOUND"; ls -la; exit 1; fi
@@ -40,6 +40,6 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v5
         with:
-          name: TapFlow-Auto-Debug-APK
+          name: TapFlow-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           
