@@ -13,8 +13,8 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Unzip TapFlow Auto v4
-        run: unzip -o TapFlowAuto_v4.zip
+      - name: Unzip TapFlow Auto v5
+        run: unzip -o TapFlowAuto_v5.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -38,4 +38,3 @@ jobs:
         with:
           name: TapFlow-Auto-Debug-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
